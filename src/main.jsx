@@ -16,7 +16,7 @@ import "./style.css";
 const BIRTHDAY_UNLOCK_TIME = new Date(
   "2026-12-10T18:30:00Z"
 ).getTime();
-// const BIRTHDAY_UNLOCK_TIME = Date.now() + 5 * 60 * 1000;
+
 
 function createConfetti() {
   return Array.from({ length: 75 }, (_, i) => ({
